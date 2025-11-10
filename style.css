@@ -1,0 +1,70 @@
+body {
+  font-family: "Inter", sans-serif;
+  background: #0b0f1a;
+  color: #e0e4f0;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #66ccff;
+}
+
+#controls {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#search {
+  padding: 8px 12px;
+  width: 60%;
+  max-width: 300px;
+  border: none;
+  border-radius: 6px;
+}
+
+#search-btn {
+  padding: 8px 12px;
+  margin-left: 8px;
+  background: #66ccff;
+  border: none;
+  color: #0b0f1a;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#items .item {
+  background: #1a1f33;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.item h3 {
+  margin: 0 0 8px;
+  color: #88e1ff;
+}
+
+.item p {
+  margin: 4px 0;
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #999;
+}
